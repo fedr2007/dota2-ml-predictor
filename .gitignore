@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pth
+*.pkl
+*.joblib
+
+# Data
+replays/
+*.dem
+*.csv
+gsi_dump.json
+datdota-export*.csv
+match_ids.txt
+replay_links.txt
+
+# Java compiled
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
